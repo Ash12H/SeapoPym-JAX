@@ -20,6 +20,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - A relaxation tendency for sponge layers along open boundaries (`phys:relaxation_tendency`).
 
 ### Changed
+- License: GPL-3.0-or-later instead of MIT, the license of SeapoPym (`SeapoPym/seapopym`), into which this
+  repository will be merged.
 - Day length follows the CBM model of Forsythe et al. (1995) with p = 0, as the original SeapoPym, instead of Brock's
   declination.
 - Cohort ageing (`lmtl:aging_flow`, `lmtl:recruitment_flow`): production is advected along the age axis by MUSCL with
