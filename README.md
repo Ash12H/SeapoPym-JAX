@@ -4,7 +4,7 @@
 ![Docs](https://github.com/Ash12H/SeapoPym-JAX/actions/workflows/docs.yml/badge.svg)
 [![Coverage](https://codecov.io/gh/Ash12H/SeapoPym-JAX/branch/main/graph/badge.svg)](https://codecov.io/gh/Ash12H/SeapoPym-JAX)
 ![Python](https://img.shields.io/badge/python-%E2%89%A53.12-blue)
-![License](https://img.shields.io/badge/license-MIT-green)
+![License](https://img.shields.io/badge/license-GPLv3%2B-blue)
 [![Ruff](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json)](https://github.com/astral-sh/ruff)
 [![uv](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/uv/main/assets/badge/v0.json)](https://github.com/astral-sh/uv)
 ![JAX](https://img.shields.io/badge/powered_by-JAX-red)
@@ -127,4 +127,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for development setup and guidelines.
 
 ## License
 
-[MIT](LICENSE) — Jules Lehodey, 2024
+This project is licensed under the GNU General Public License v3.0 or later (GPLv3+). See [LICENSE](LICENSE) for details.
